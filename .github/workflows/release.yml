@@ -48,7 +48,7 @@ jobs:
         with:
           go-version: ${{ env.GO_VERSION }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
 
@@ -141,7 +141,7 @@ jobs:
           mkdir -p sdk
           tar -xzf ".tmp/release/forgejo-sdk-${SDK_LANGUAGE}-${GITHUB_REF_NAME}.tar.gz" -C sdk
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: matrix.language == 'nodejs'
         with:
           node-version: ${{ env.NODE_VERSION }}
