@@ -3,7 +3,7 @@ go = "1.27.4"
 pulumi = "3.279.0"
 jq = "1.8.2"
 "github:caarlos0/svu" = "v3.4.4"
-goreleaser = "2.20.4"
+goreleaser = "2.20.5"
 golangci-lint = "2.15.0"
 
 [tasks.fmt]
